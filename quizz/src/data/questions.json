@@ -1,0 +1,12 @@
+[
+  {
+    "question": "¿Cuál es la capital de Francia?",
+    "options": ["Madrid", "París", "Roma"],
+    "answer": "París"
+  },
+  {
+    "question": "¿Cuánto es 5 + 3?",
+    "options": ["6", "8", "10"],
+    "answer": "8"
+  }
+]
